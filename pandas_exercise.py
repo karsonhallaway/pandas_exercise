@@ -40,6 +40,9 @@ header("Average score per course")
 print(avg_score_per_course)
 
 # Top 3 students by score 
+top_students = df.nlargest(3, "score") 
+header("Top 3 Students:")
+print(top_students)
 
 # Average hours studied for students who passed vs. didn't pass
 
