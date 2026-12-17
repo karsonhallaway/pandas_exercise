@@ -45,6 +45,9 @@ header("Top 3 Students:")
 print(top_students)
 
 # Average hours studied for students who passed vs. didn't pass
+avg_hours_studied = df.groupby("passed")["hours_studied"].mean()
+header("Average hours studied for students who passed vs failed:")
+print(avg_hours_studied)
 
 # Create a "grade" column: 90+ = "A", 80-89= "B", 70-79= "C", below 70 = "F"
 
