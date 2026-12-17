@@ -1,4 +1,4 @@
-
+import pandas as pd
 
 data = {
     "student": ["Alice", "Bob", "Charlie", "Diana", "Eve",
@@ -9,6 +9,14 @@ data = {
     "hours_studied": [20, 12, 18, 22, 15, 8, 25, 10, 16, 19],
     "passed": [True, True, True, True, True, False, True, False, True, True],
 }
+
+df = pd.DataFrame(data)
+
+print(df) 
+
+print(df.shape)
+print(df.dtypes)
+print(df.describe) 
 
 # Number of students in each course 
 
