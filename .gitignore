@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Jupyter (if you use notebooks for pandas)
+.ipynb_checkpoints/
