@@ -1,5 +1,11 @@
 import pandas as pd
 
+def header(title): 
+    print("")
+    print("="*50)
+    print(title.center(50))
+    print("="*50)
+
 data = {
     "student": ["Alice", "Bob", "Charlie", "Diana", "Eve",
                  "Frank", "Grace", "Henry", "Iris", "Jack"],
@@ -13,14 +19,17 @@ data = {
 df = pd.DataFrame(data)
 
 print(df) 
-
 print(df.shape)
 print(df.dtypes)
 print(df.describe) 
 
-# Number of students in each course 
+# Number of students in each course
+students_per_course = df.groupby("course")["student"].count()
+header("Number of students in each course:")
+print(students_per_course)
 
 # Average score per course
+
 
 # Top 3 students by score 
 
