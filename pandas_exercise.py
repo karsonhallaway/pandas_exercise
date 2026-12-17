@@ -19,9 +19,15 @@ data = {
 df = pd.DataFrame(data)
 
 print(df) 
+
+print("\n DataFrame Shape:")
 print(df.shape)
+print("\n DataFrame Types:")
 print(df.dtypes)
-print(df.describe) 
+print("\n Describe Data Frame:")
+print(df.describe())
+print("\n DataFrame info")
+print(df.info())
 
 # Number of students in each course
 students_per_course = df.groupby("course")["student"].count()
@@ -29,7 +35,9 @@ header("Number of students in each course:")
 print(students_per_course)
 
 # Average score per course
-
+avg_score_per_course = df.groupby("course")["score"].mean()
+header("Average score per course")
+print(avg_score_per_course)
 
 # Top 3 students by score 
 
