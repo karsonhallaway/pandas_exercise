@@ -50,6 +50,11 @@ header("Average hours studied for students who passed vs failed:")
 print(avg_hours_studied)
 
 # Create a "grade" column: 90+ = "A", 80-89= "B", 70-79= "C", below 70 = "F"
+df["grade"] = df["score"].apply(lambda x: "A" if x >=90 else ("B" if x >=80 else ("C" if x >= 70 else "F")))
+header("DataFrame with Grades:")
+print(df[["student", "course", "score", "grade"]])
 
 # distribution of grades per course
+header("Distribution of Grades per Course:")
+print(df.groupby("course")["grade"].value_counts().unstack(fill_value=0))
 
