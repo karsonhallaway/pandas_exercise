@@ -10,3 +10,15 @@ data = {
     "passed": [True, True, True, True, True, False, True, False, True, True],
 }
 
+# Number of students in each course 
+
+# Average score per course
+
+# Top 3 students by score 
+
+# Average hours studied for students who passed vs. didn't pass
+
+# Create a "grade" column: 90+ = "A", 80-89= "B", 70-79= "C", below 70 = "F"
+
+# distribution of grades per course
+
